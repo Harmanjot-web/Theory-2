@@ -1,8 +1,8 @@
 # Theory 2
 
 > Student Name: **Harmanjot Singh**
-
-![Website Screenshot](./docs/images/screenshot.png)
+> GitHub Username: **Harmanjot-web**
+![Website Screenshot](./docs/images/website-screenshot.png)
 
 In this assignment, you will demonstrate your ability to
 
