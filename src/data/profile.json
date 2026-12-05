@@ -1,95 +1,98 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Harmanjot Singh - Front-End Web Developer",
+    "description": "I'm a front-end web developer based in Alberta, Canada, passionate about creating responsive, accessible and user-friendly websites using modern web technologies.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
       "frameworkName": "React",
       "frameworkUrl": "https://react.dev/",
-      "author": "AI under the guidance of DanG-IT Professional"
+      "author": "Harmanjot Singh under the guidance of DanG-IT Professional"
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Harmanjot Singh",
+    "jobTitle": "Front-End Web Developer",
+    "worksFor": "Independent",
+    "location": "Sherwood Park, Alberta, Canada",
+    "countryCode": "CA",
+    "nationality": "Indian",
+    "publisherName": "Harmanjot Singh",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://github.com/Harmanjot-web",
+      "https://www.linkedin.com/in/harmanjot-web/",
+      "https://harmanjotsingh.tech"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Harmanjot Singh",
+    "summary": "a front-end web developer passionate about creating modern, responsive and visually engaging digital experiences",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/Harmanjot-web"
       },
       {
         "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
+        "screenReaderLabel": "LinkedIn Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/harmanjot-web/"
       },
       {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "ariaLabel": "personal portfolio",
+        "screenReaderLabel": "Personal Portfolio",
+        "icon": "ri:global-line",
+        "url": "https://harmanjotsingh.tech"
       }
     ],
     "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
+      "url": "https://harmanjotsingh.tech",
       "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
+      "imageAlt": "Visit my personal portfolio"
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "Profile image of Harmanjot Singh"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Harmanjot, a front-end web developer based in Alberta, Canada. I'm currently completing my Digital Media and IT diploma at NAIT, specializing in Web Design and Development.",
+    "toolsIntro": "My primary tools and technologies include:",
     "tools": [
+      "HTML & CSS",
       "JavaScript",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "Next.js",
+      "PHP",
+      "WordPress",
+      "Figma",
+      "Git & GitHub"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Beyond coding, I'm interested in UI/UX design, photography, music and technology. In my free time, I enjoy playing table tennis, exploring new design trends and working on personal projects.",
+    "approach": "I enjoy combining creativity with technical problem-solving to build websites that are both visually appealing and functional. My goal is to continuously improve my skills and create meaningful digital experiences."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "harmanjotsingh2425@gmail.com",
+    "location": "Sherwood Park, Alberta, Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/harmanjot-web/"
       },
       {
-        "label": "Github",
-        "url": "https://github.com/Ladvace"
+        "label": "GitHub",
+        "url": "https://github.com/Harmanjot-web"
       },
       {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "label": "Portfolio",
+        "url": "https://harmanjotsingh.tech"
       }
     ]
   },
@@ -101,7 +104,7 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently completing my diploma at NAIT and exploring front-end development opportunities"
   },
   "sections": {
     "schoolAssignment": {
